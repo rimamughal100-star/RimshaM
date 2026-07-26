@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rimsha Arshad — PhD Scholar, Education &amp; Curriculum Development</title>
+<meta name="description" content="Research portfolio of Rimsha Arshad, PhD scholar working on generative AI, personalized learning, and curriculum development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F6F4EF;
+    --paper-raised:#FFFFFF;
+    --ink:#1C2B3A;
+    --ink-soft:#46566B;
+    --ink-faint:#8593A3;
+    --accent:#9C6B30;
+    --accent-soft:#C79A5C;
+    --rule:#D8D2C4;
+    --highlight-bg:#EFE8D8;
+    --radius:2px;
+    --measure:68ch;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',-apple-system,sans-serif;
+    font-size:17px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid var(--accent-soft);}
+  a:hover{color:var(--ink);border-bottom-color:var(--ink);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;}
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    color:var(--ink);
+    margin:0;
+    letter-spacing:-0.01em;
+  }
+  .wrap{max-width:840px;margin:0 auto;padding:0 28px;}
+  .mono{font-family:'IBM Plex Mono',monospace;letter-spacing:0.02em;}
+
+  /* ---- Nav ---- */
+  header.site-head{
+    position:sticky;top:0;z-index:10;
+    background:rgba(246,244,239,0.92);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--rule);
+  }
+  .nav-row{
+    max-width:840px;margin:0 auto;padding:16px 28px;
+    display:flex;justify-content:space-between;align-items:center;
+    gap:16px;flex-wrap:wrap;
+  }
+  .nav-name{font-family:'Fraunces',serif;font-weight:600;font-size:1.05rem;color:var(--ink);}
+  .nav-name a{border-bottom:none;color:var(--ink);}
+  nav.links{display:flex;gap:22px;flex-wrap:wrap;}
+  nav.links a{
+    border-bottom:none;color:var(--ink-soft);font-size:0.92rem;font-weight:500;
+    text-transform:uppercase;letter-spacing:0.06em;
+  }
+  nav.links a:hover{color:var(--accent);}
+
+  /* ---- Hero ---- */
+  .hero{padding:72px 0 56px;}
+  .eyebrow{
+    font-family:'IBM Plex Mono',monospace;font-size:0.82rem;color:var(--accent);
+    text-transform:uppercase;letter-spacing:0.12em;margin-bottom:14px;
+  }
+  .hero h1{font-size:clamp(2.1rem,5vw,3.1rem);line-height:1.08;max-width:14ch;}
+  .hero .role{
+    margin-top:14px;font-size:1.05rem;color:var(--ink-soft);max-width:var(--measure);
+  }
+  .hero .badges{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;}
+  .badge{
+    font-family:'IBM Plex Mono',monospace;font-size:0.78rem;padding:5px 10px;
+    background:var(--highlight-bg);color:var(--ink-soft);border-radius:var(--radius);
+    border:1px solid var(--rule);
+  }
+
+  /* ---- Marginalia statement ---- */
+  .statement{
+    margin:44px 0 8px;
+    padding-left:22px;
+    border-left:3px solid var(--accent);
+    max-width:var(--measure);
+  }
+  .statement p{
+    font-family:'Fraunces',serif;font-style:italic;font-weight:400;
+    font-size:1.25rem;line-height:1.55;color:var(--ink);margin:0;
+  }
+
+  /* ---- Section shell ---- */
+  section{padding:56px 0;border-top:1px solid var(--rule);}
+  .section-head{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;}
+  .section-head .num{font-family:'IBM Plex Mono',monospace;color:var(--ink-faint);font-size:0.9rem;}
+  .section-head h2{font-size:1.5rem;}
+
+  /* ---- Research / project card ---- */
+  .project-card{
+    background:var(--paper-raised);
+    border:1px solid var(--rule);
+    border-radius:var(--radius);
+    padding:26px 28px;
+  }
+  .project-card .tag{
+    display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:0.75rem;
+    color:var(--accent);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:10px;
+  }
+  .project-card h3{font-size:1.15rem;margin-bottom:8px;}
+  .project-card p{color:var(--ink-soft);margin:0;max-width:var(--measure);}
+  .project-meta{
+    margin-top:16px;display:flex;gap:22px;flex-wrap:wrap;
+    font-family:'IBM Plex Mono',monospace;font-size:0.82rem;color:var(--ink-faint);
+  }
+
+  .interests{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;}
+  .interests span{
+    font-size:0.85rem;color:var(--ink-soft);padding:6px 12px;
+    border:1px solid var(--rule);border-radius:20px;
+  }
+
+  /* ---- Publications ---- */
+  .pub{
+    display:grid;grid-template-columns:52px 1fr;gap:18px;
+    padding:22px 0;border-bottom:1px solid var(--rule);
+  }
+  .pub:last-child{border-bottom:none;}
+  .pub .idx{font-family:'IBM Plex Mono',monospace;color:var(--accent);font-size:0.95rem;padding-top:2px;}
+  .pub h3{font-size:1.05rem;font-weight:600;line-height:1.4;}
+  .pub .venue{color:var(--ink-soft);font-size:0.92rem;margin-top:6px;}
+  .pub .venue .year{color:var(--ink-faint);}
+  .pub .links{margin-top:10px;display:flex;gap:16px;font-size:0.85rem;}
+
+  /* ---- CV / contact ---- */
+  .cta-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;}
+  .btn{
+    font-family:'IBM Plex Mono',monospace;font-size:0.85rem;
+    padding:11px 18px;border:1px solid var(--ink);border-radius:var(--radius);
+    color:var(--ink);border-bottom:1px solid var(--ink);
+  }
+  .btn:hover{background:var(--ink);color:var(--paper);}
+  .btn.primary{background:var(--ink);color:var(--paper);}
+  .btn.primary:hover{background:var(--accent);border-color:var(--accent);color:var(--paper);}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px 32px;margin-top:8px;max-width:520px;}
+  .contact-grid .label{font-family:'IBM Plex Mono',monospace;font-size:0.78rem;color:var(--ink-faint);text-transform:uppercase;letter-spacing:0.08em;}
+  .contact-grid .value{margin-top:4px;}
+
+  footer{padding:36px 0 60px;color:var(--ink-faint);font-size:0.85rem;}
+
+  @media (max-width:600px){
+    .contact-grid{grid-template-columns:1fr;}
+    nav.links{gap:14px;}
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="nav-row">
+    <div class="nav-name"><a href="#top">Rimsha Arshad</a></div>
+    <nav class="links">
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap" id="top">
+
+  <section class="hero" style="border-top:none;padding-bottom:0;">
+    <div class="eyebrow">PhD Scholar · Education &amp; Educational Technology</div>
+    <h1>Rimsha Arshad</h1>
+    <p class="role">PhD Scholar, Department of Education (Curriculum Development), Lahore College for Women University (LCWU), Lahore, Pakistan. Researching how students experience generative AI in personalized learning, with a focus on gender and disciplinary context in Pakistani higher education.</p>
+    <div class="badges">
+      <span class="badge">HEC-NRPU Funded Researcher</span>
+      <span class="badge">2 Peer-Reviewed Publications</span>
+      <span class="badge">Qualitative &amp; Mixed Methods</span>
+    </div>
+
+    <div class="statement">
+      <p>"Numbers can establish that students use a technology. They cannot explain how students understand that use — which is the gap this research tries to close."</p>
+    </div>
+  </section>
+
+  <section id="research">
+    <div class="section-head"><span class="num mono">01</span><h2>Research</h2></div>
+
+    <div class="project-card">
+      <span class="tag">Funded Project · HEC-NRPU</span>
+      <h3>Transforming STEM Pedagogy through AI-Driven Immersive Learning and Augmented Reality Integration for Women Faculty Empowerment</h3>
+      <p>Funded by the Higher Education Commission (HEC) under the National Research Programme for Universities (NRPU), this project explores how AI-driven immersive learning and augmented reality can enhance teaching effectiveness, engagement, and digital transformation in higher education, with a focus on empowering women STEM faculty.</p>
+      <div class="project-meta">
+        <span>Role: Research Assistant</span>
+        <span>Duration: June 2026 &ndash; October 2027</span>
+        <span>Status: Ongoing</span>
+      </div>
+    </div>
+
+    <div class="interests">
+      <span>Generative AI in Education</span>
+      <span>Personalized Learning</span>
+      <span>Gender &amp; Technology Adoption</span>
+      <span>Qualitative Research Methods</span>
+      <span>Higher Education Policy</span>
+    </div>
+  </section>
+
+  <section id="publications">
+    <div class="section-head"><span class="num mono">02</span><h2>Publications</h2></div>
+
+    <div class="pub">
+      <div class="idx">01</div>
+      <div>
+        <h3>Beyond the Numbers: A Qualitative Exploration of Female University Students' Experiences with Generative AI in Personalized Learning at a Pakistani University</h3>
+        <div class="venue">The Regional Tribune, 5(5), 14&ndash;31. <span class="year">2026</span></div>
+        <div class="links">
+          <a href="https://doi.org/10.55737/trt/v-v.246" target="_blank" rel="noopener">DOI / Read</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub">
+      <div class="idx">02</div>
+      <div>
+        <h3>Developing a Future-Ready AI-Integrated Curriculum Framework for Higher Education</h3>
+        <div class="venue">Qlantic Journal of Social Sciences, 7(2), 121&ndash;130. <span class="year">2026</span></div>
+        <div class="links">
+          <a href="https://doi.org/10.55737/qjss.vii-ii.26520" target="_blank" rel="noopener">DOI / Read</a>
+        </div>
+      </div>
+    </div>
+
+    
+  </section>
+
+  <section id="cv">
+    <div class="section-head"><span class="num mono">03</span><h2>CV</h2></div>
+    <p style="color:var(--ink-soft);max-width:var(--measure);">A full curriculum vitae, including education, teaching experience, grants, and conference presentations, is available below.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="cv.pdf">Download CV (PDF)</a>
+      <a class="btn" href="https://scholar.google.com/" target="_blank" rel="noopener">Google Scholar</a>
+      <a class="btn" href="https://orcid.org/" target="_blank" rel="noopener">ORCID</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-head"><span class="num mono">04</span><h2>Contact</h2></div>
+    <div class="contact-grid">
+      <div>
+        <div class="label">Email</div>
+        <div class="value"><a href="mailto:RimshaArhad.lcwu@gmail.com">RimshaArhad.lcwu@gmail.com</a></div>
+      </div>
+      <div>
+        <div class="label">Department</div>
+        <div class="value">Education (Curriculum Development), LCWU</div>
+      </div>
+      <div>
+        <div class="label">Location</div>
+        <div class="value">Lahore, Pakistan</div>
+      </div>
+      <div>
+        <div class="label">Profiles</div>
+        <div class="value"><a href="#" target="_blank" rel="noopener">LinkedIn</a> · <a href="#" target="_blank" rel="noopener">ResearchGate</a></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Rimsha Arshad. Built with a simple static page — no tracking, no ads.
+  </footer>
+
+</div>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
